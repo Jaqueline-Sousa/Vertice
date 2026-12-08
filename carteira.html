@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carteira · Invest V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="carteira.css">
+  <script src="carteira.js" defer></script>
+</head>
+<body>
+  <div class="app">
+
+    <aside class="menu">
+      <div class="marca">
+        <img src="img/mascote.png" alt="Logo V">
+        <h2>Invest V</h2>
+      </div>
+
+      <nav>
+        <a href="principal.html"><i class="fa-solid fa-house"></i> Início</a>
+        <a href="aprender.html"><i class="fa-solid fa-book-open"></i> Aprender</a>
+        <a href="simulador.html"><i class="fa-solid fa-chart-line"></i> Simulador</a>
+        <a href="carteira.html" class="ativo"><i class="fa-solid fa-wallet"></i> Carteira</a>
+        <a href="#"><i class="fa-solid fa-trophy"></i> Desafios</a>
+      </nav>
+
+      <button type="button" id="sair"><i class="fa-solid fa-right-from-bracket"></i> Sair</button>
+    </aside>
+
+    <main class="conteudo">
+
+      <header class="topo">
+        <div>
+          <p class="subtitulo-topo">Controle financeiro virtual</p>
+          <h1>Minha carteira</h1>
+        </div>
+      </header>
+
+      <!-- Destaque principal do saldo disponível -->
+      <section class="cartao-saldo-principal">
+        <div class="saldo-info">
+          <span class="saldo-rotulo">Saldo disponível</span>
+          <strong class="saldo-valor" id="saldoDisponivel">R$ 10.000,00</strong>
+          <p class="saldo-observacao">Dinheiro virtual disponível para treinar e concluir aulas.</p>
+        </div>
+
+        <a href="aprender.html" class="btn-ir-aulas">Ir para as aulas</a>
+      </section>
+
+      <!-- Resumo de saldo inicial e valores utilizados -->
+      <section class="resumo-carteira">
+        <article class="box-resumo">
+          <span>Saldo inicial de treino</span>
+          <strong id="saldoInicialCarteira">R$ 10.000,00</strong>
+        </article>
+
+        <article class="box-resumo gasto">
+          <span>Total utilizado nas aulas</span>
+          <strong id="totalUtilizadoCarteira">R$ 0,00</strong>
+        </article>
+      </section>
+
+      <!-- Histórico de movimentações -->
+      <section class="historico-carteira">
+        <h2>Movimentações da carteira</h2>
+
+        <div id="listaMovimentacoes">
+          <div class="item-extrato">
+            <div>
+              <strong>Saldo inicial liberado</strong>
+              <p>Crédito de treino na plataforma</p>
+            </div>
+            <span class="valor-entrada">+ R$ 10.000,00</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+</body>
+</html>

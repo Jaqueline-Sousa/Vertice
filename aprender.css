@@ -1,0 +1,502 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BODY */
+body {
+  background: #0f071a;
+  color: #f3eefc;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* APP */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ---------- MENU LATERAL ---------- */
+.menu {
+  width: 260px;
+  background: #190c2c;
+  border-right: 1px solid #2a1845;
+  padding: 26px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.marca img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.marca h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 22px;
+}
+
+.menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  color: #d9cfee;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.menu nav a:hover {
+  background: #221140;
+}
+
+.menu nav a.ativo {
+  background: #a020f0;
+  color: #fff;
+  font-weight: 600;
+}
+
+#sair {
+  margin-top: auto;
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #432a68;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 15px;
+  transition: background 0.2s ease;
+}
+
+#sair:hover {
+  background: #221140;
+}
+
+/* ---------- CONTEÚDO ---------- */
+.conteudo {
+  flex: 1;
+  padding: 32px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+#ola {
+  color: #c36ad6;
+  font-weight: 600;
+}
+
+.topo h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.saldo {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 20px;
+  background: #190c2c;
+  border: 1px solid #2a1845;
+  border-radius: 16px;
+}
+
+.saldo span {
+  font-size: 13px;
+  color: #d9cfee;
+}
+
+.saldo strong {
+  font-size: 26px;
+  color: #2ecc8f;
+}
+
+.saldo small {
+  font-size: 13px;
+  color: #c36ad6;
+}
+
+.etiqueta {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #e6d3ef;
+}
+
+/* ---------- DICA DO MASCOTE ---------- */
+.dica {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dica img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.dica p {
+  padding: 12px 18px;
+  background: #fff;
+  color: #222;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* ---------- ÁREA DE APRENDER + BARRA DE PROGRESSO ---------- */
+.area-aprender {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.progresso-aprender {
+  padding: 16px 20px;
+  background: #190c2c;
+  border: 1px solid #2a1845;
+  border-radius: 14px;
+}
+
+.progresso-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.progresso-aprender small {
+  font-size: 13px;
+  color: #d9cfee;
+}
+
+.barra {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.barra i {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: #2ecc8f;
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+
+/* ---------- PESQUISA E FILTROS ---------- */
+.barra-pesquisa-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.campo-pesquisa {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #190c2c;
+  border: 1px solid #2a1845;
+  border-radius: 12px;
+  color: #d9cfee;
+  transition: border-color 0.2s ease;
+}
+
+.campo-pesquisa:focus-within {
+  border-color: #2ecc8f;
+}
+
+.campo-pesquisa input {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: #f3eefc;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.campo-pesquisa input::placeholder {
+  color: #9f8ec4;
+}
+
+.btn-limpar {
+  background: transparent;
+  border: 0;
+  color: #d9cfee;
+  font-size: 14px;
+  padding: 4px;
+  transition: color 0.2s ease;
+}
+
+.btn-limpar:hover {
+  color: #2ecc8f;
+}
+
+.filtros-aula {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filtro-btn {
+  padding: 10px 16px;
+  background: #190c2c;
+  border: 1px solid #2a1845;
+  border-radius: 10px;
+  color: #d9cfee;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.filtro-btn:hover {
+  border-color: #c36ad6;
+}
+
+.filtro-btn.ativo {
+  background: rgba(46, 204, 143, 0.16);
+  border-color: #2ecc8f;
+  color: #2ecc8f;
+}
+
+.sem-resultados {
+  padding: 18px;
+  background: #190c2c;
+  border: 1px dashed #432a68;
+  border-radius: 12px;
+  color: #d9cfee;
+  text-align: center;
+}
+
+/* ---------- TRILHA E CARDS DE AULA ---------- */
+.trilha {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 20px;
+  background: #190c2c;
+  border: 1px solid #2a1845;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.card.card-aula {
+  background: rgba(46, 204, 143, 0.14);
+  border-color: #2ecc8f;
+  box-shadow: 0 0 0 1px rgba(46, 204, 143, 0.22);
+}
+
+.card.card-aula:hover {
+  background: rgba(46, 204, 143, 0.22);
+  transform: translateY(-2px);
+}
+
+.card.card-aula .etiqueta {
+  color: #2ecc8f;
+  font-weight: 700;
+}
+
+.card.card-aula h3 {
+  font-size: 18px;
+  color: #eafff6;
+}
+
+.card.card-aula p {
+  font-size: 15px;
+  color: #c8f3e1;
+}
+
+.card.concluido {
+  background: rgba(46, 204, 143, 0.24);
+  border-color: #2ecc8f;
+}
+
+/* ---------- REINICIAR ---------- */
+.reiniciar {
+  align-self: flex-start;
+  padding: 12px 18px;
+  background: transparent;
+  color: #fff;
+  border: 1px solid #432a68;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.reiniciar:hover {
+  background: #221140;
+}
+
+a:focus-visible,
+button:focus-visible,
+.card:focus-visible {
+  outline: 2px solid #2ecc8f;
+  outline-offset: 2px;
+}
+
+/* ---------- MODAL ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 4, 18, 0.82);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal-backdrop.aberto {
+  display: flex;
+}
+
+.modal-painel {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  background: #190c2c;
+  border: 1px solid #2ecc8f;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #f3eefc;
+}
+
+.modal-fechar {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: 1px solid #432a68;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: background 0.2s ease;
+}
+
+.modal-fechar:hover {
+  background: #221140;
+}
+
+.modal-conteudo {
+  background: rgba(15, 7, 26, 0.72);
+  border: 1px solid #2a1845;
+  border-radius: 12px;
+  padding: 16px;
+  color: #d9cfee;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.modal-concluir {
+  align-self: flex-start;
+  padding: 12px 20px;
+  background: #2ecc8f;
+  color: #0f071a;
+  border: 0;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: filter 0.2s ease, transform 0.15s ease;
+}
+
+.modal-concluir:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.modal-concluir:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .menu {
+    width: 100%;
+  }
+
+  .menu nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  #sair {
+    margin-top: 0;
+  }
+
+  .trilha {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .conteudo {
+    padding: 20px;
+  }
+
+  .topo,
+  .progresso-topo {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .trilha {
+    grid-template-columns: 1fr;
+  }
+}

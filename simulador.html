@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador · Invest V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="simulador.css">
+  <script src="simulador.js" defer></script>
+</head>
+<body>
+  <div class="app">
+
+    <aside class="menu">
+      <div class="marca">
+        <img src="img/mascote.png" alt="Logo V">
+        <h2>Invest V</h2>
+      </div>
+
+      <nav>
+        <a href="principal.html"><i class="fa-solid fa-house"></i> Início</a>
+        <a href="aprender.html"><i class="fa-solid fa-book-open"></i> Aprender</a>
+        <a href="simulador.html" class="ativo"><i class="fa-solid fa-chart-line"></i> Simulador</a>
+        <a href="carteira.html"><i class="fa-solid fa-wallet"></i> Carteira</a>
+        <a href="#"><i class="fa-solid fa-trophy"></i> Desafios</a>
+      </nav>
+
+      <button type="button" id="sair"><i class="fa-solid fa-right-from-bracket"></i> Sair</button>
+    </aside>
+
+    <main class="conteudo">
+
+      <header class="topo">
+        <div>
+          <p class="subtitulo-topo">Acompanhamento de aprendizagem</p>
+          <h1>Simulador e progresso nas aulas</h1>
+        </div>
+      </header>
+
+      <!-- Painel principal de progresso nas aulas -->
+      <section class="painel-progresso">
+        <div class="progresso-cabecalho">
+          <span class="etiqueta-verde">Progresso geral nas aulas</span>
+          <strong class="progresso-porcentagem" id="simuladorPorcentagem">0%</strong>
+        </div>
+
+        <div class="barra-progresso-trilha">
+          <i class="barra-progresso-preenchimento" id="simuladorBarra" style="width: 0%"></i>
+        </div>
+
+        <div class="progresso-legenda">
+          <span id="simuladorResumoAulas">0 de 5 aulas concluídas</span>
+          <span id="simuladorNivel">Nível atual: Iniciante</span>
+        </div>
+      </section>
+
+      <!-- Métricas do progresso -->
+      <section class="grade-metricas-aulas">
+        <article class="card-metrica destaque-concluido">
+          <span>Aulas concluídas</span>
+          <strong id="qtdConcluidas">0</strong>
+        </article>
+
+        <article class="card-metrica">
+          <span>Aulas pendentes</span>
+          <strong id="qtdPendentes">5</strong>
+        </article>
+
+        <article class="card-metrica">
+          <span>Total de aulas</span>
+          <strong id="qtdTotal">5</strong>
+        </article>
+      </section>
+
+      <!-- Status detalhado de cada aula -->
+      <section class="lista-progresso-aulas" id="listaStatusAulas">
+        <div class="item-aula-status" data-aula="Primeiros passos">
+          <div>
+            <strong>Aula 01 · Primeiros passos</strong>
+            <p>O que é investir e por que o dinheiro parado perde valor.</p>
+          </div>
+          <span class="selo-status pendente">Pendente</span>
+        </div>
+
+        <div class="item-aula-status" data-aula="Juros compostos">
+          <div>
+            <strong>Aula 02 · Juros compostos</strong>
+            <p>Como os juros sobre juros aceleram o crescimento do seu dinheiro.</p>
+          </div>
+          <span class="selo-status pendente">Pendente</span>
+        </div>
+
+        <div class="item-aula-status" data-aula="Renda fixa e Tesouro">
+          <div>
+            <strong>Aula 03 · Renda fixa e Tesouro</strong>
+            <p>Entenda títulos públicos, CDBs e previsibilidade de retorno.</p>
+          </div>
+          <span class="selo-status pendente">Pendente</span>
+        </div>
+
+        <div class="item-aula-status" data-aula="Ações e dividendos">
+          <div>
+            <strong>Aula 04 · Ações e dividendos</strong>
+            <p>Como se tornar sócio de empresas e receber parte dos lucros.</p>
+          </div>
+          <span class="selo-status pendente">Pendente</span>
+        </div>
+
+        <div class="item-aula-status" data-aula="Diversificação e risco">
+          <div>
+            <strong>Aula 05 · Diversificação e risco</strong>
+            <p>Como distribuir seus aportes para reduzir oscilações na carteira.</p>
+          </div>
+          <span class="selo-status pendente">Pendente</span>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+</body>
+</html>

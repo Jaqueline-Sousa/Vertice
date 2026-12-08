@@ -1,0 +1,300 @@
+/* =========================================================
+   SIMULADOR.CSS - Estilo focado no progresso nas aulas
+   ========================================================= */
+
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* BASE */
+  body {
+    background: #0f071a;
+    color: #f3eefc;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+  
+  .app {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  /* ---------- MENU LATERAL ---------- */
+  .menu {
+    width: 260px;
+    background: #190c2c;
+    border-right: 1px solid #2a1845;
+    padding: 26px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+  
+  .marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .marca img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+  }
+  
+  .marca h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 22px;
+  }
+  
+  .menu nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .menu nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    color: #d9cfee;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  
+  .menu nav a:hover {
+    background: #221140;
+  }
+  
+  .menu nav a.ativo {
+    background: #a020f0;
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  #sair {
+    margin-top: auto;
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #432a68;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 15px;
+  }
+  
+  #sair:hover {
+    background: #221140;
+  }
+  
+  /* ---------- CONTEÚDO PRINCIPAL ---------- */
+  .conteudo {
+    flex: 1;
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .subtitulo-topo {
+    color: #c36ad6;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .topo h1 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 30px;
+    line-height: 1.2;
+  }
+  
+  /* ---------- PAINEL DE PROGRESSO NAS AULAS ---------- */
+  .painel-progresso {
+    background: linear-gradient(135deg, #1f0e38 0%, #150926 100%);
+    border: 1px solid #381e61;
+    border-radius: 18px;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .progresso-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .etiqueta-verde {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #2ecc8f;
+  }
+  
+  .progresso-porcentagem {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    color: #2ecc8f;
+  }
+  
+  /* Barra de progresso principal */
+  .barra-progresso-trilha {
+    width: 100%;
+    height: 14px;
+    background: #0c0517;
+    border: 1px solid #2d184f;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  
+  .barra-progresso-preenchimento {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #a020f0, #2ecc8f);
+    border-radius: 999px;
+    transition: width 0.5s ease;
+  }
+  
+  .progresso-legenda {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #d9cfee;
+  }
+  
+  /* ---------- RESUMO EM CARDS DO PROGRESSO ---------- */
+  .grade-metricas-aulas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  
+  .card-metrica {
+    background: #190c2c;
+    border: 1px solid #2a1845;
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .card-metrica span {
+    font-size: 13px;
+    color: #bfb1dc;
+  }
+  
+  .card-metrica strong {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 24px;
+    color: #f3eefc;
+  }
+  
+  .card-metrica.destaque-concluido {
+    border-color: #2ecc8f;
+    background: rgba(46, 204, 143, 0.1);
+  }
+  
+  .card-metrica.destaque-concluido strong {
+    color: #2ecc8f;
+  }
+  
+  /* ---------- LISTA DE AULAS / STATUS NO SIMULADOR ---------- */
+  .lista-progresso-aulas {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .item-aula-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background: #190c2c;
+    border: 1px solid #2a1845;
+    border-radius: 14px;
+  }
+  
+  .item-aula-status.concluida {
+    border-color: rgba(46, 204, 143, 0.5);
+    background: rgba(46, 204, 143, 0.08);
+  }
+  
+  .selo-status {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  
+  .selo-status.feito {
+    background: rgba(46, 204, 143, 0.2);
+    color: #2ecc8f;
+  }
+  
+  .selo-status.pendente {
+    background: rgba(195, 106, 214, 0.18);
+    color: #c36ad6;
+  }
+  
+  /* ---------- RESPONSIVO ---------- */
+  @media (max-width: 900px) {
+    .app {
+      flex-direction: column;
+    }
+  
+    .menu {
+      width: 100%;
+    }
+  
+    .menu nav {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  
+    #sair {
+      margin-top: 0;
+    }
+  
+    .grade-metricas-aulas {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .conteudo {
+      padding: 20px;
+    }
+  
+    .item-aula-status {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }

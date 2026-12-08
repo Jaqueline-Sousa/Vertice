@@ -1,0 +1,283 @@
+/* =========================================================
+   CARTEIRA.CSS - Estilo focado no saldo disponível do aluno
+   ========================================================= */
+
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* BASE */
+  body {
+    background: #0f071a;
+    color: #f3eefc;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+  
+  .app {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  /* ---------- MENU LATERAL ---------- */
+  .menu {
+    width: 260px;
+    background: #190c2c;
+    border-right: 1px solid #2a1845;
+    padding: 26px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+  
+  .marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .marca img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+  }
+  
+  .marca h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 22px;
+  }
+  
+  .menu nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .menu nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    color: #d9cfee;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  
+  .menu nav a:hover {
+    background: #221140;
+  }
+  
+  .menu nav a.ativo {
+    background: #a020f0;
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  #sair {
+    margin-top: auto;
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #432a68;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 15px;
+  }
+  
+  #sair:hover {
+    background: #221140;
+  }
+  
+  /* ---------- CONTEÚDO PRINCIPAL ---------- */
+  .conteudo {
+    flex: 1;
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .topo h1 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 30px;
+    line-height: 1.2;
+  }
+  
+  .subtitulo-topo {
+    color: #c36ad6;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  /* ---------- CARTÃO PRINCIPAL DE SALDO DISPONÍVEL ---------- */
+  .cartao-saldo-principal {
+    background: linear-gradient(135deg, #1b0e30 0%, #122923 100%);
+    border: 1px solid #2ecc8f;
+    box-shadow: 0 10px 30px rgba(46, 204, 143, 0.12);
+    border-radius: 20px;
+    padding: 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .saldo-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .saldo-rotulo {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #c8f3e1;
+    font-weight: 600;
+  }
+  
+  .saldo-valor {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #2ecc8f;
+    line-height: 1.1;
+  }
+  
+  .saldo-observacao {
+    font-size: 14px;
+    color: #d9cfee;
+  }
+  
+  .btn-ir-aulas {
+    padding: 14px 22px;
+    background: #2ecc8f;
+    color: #0f071a;
+    border: 0;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    transition: transform 0.15s ease, filter 0.2s ease;
+  }
+  
+  .btn-ir-aulas:hover {
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+  }
+  
+  /* ---------- CARDS SECUNDÁRIOS DA CARTEIRA ---------- */
+  .resumo-carteira {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  
+  .box-resumo {
+    background: #190c2c;
+    border: 1px solid #2a1845;
+    border-radius: 16px;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .box-resumo span {
+    font-size: 13px;
+    color: #bfb1dc;
+  }
+  
+  .box-resumo strong {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 24px;
+    color: #f3eefc;
+  }
+  
+  .box-resumo.gasto strong {
+    color: #ff7b9c;
+  }
+  
+  /* ---------- HISTÓRICO DE MOVIMENTAÇÕES ---------- */
+  .historico-carteira {
+    background: #190c2c;
+    border: 1px solid #2a1845;
+    border-radius: 16px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  
+  .historico-carteira h2 {
+    font-size: 18px;
+    color: #f3eefc;
+  }
+  
+  .item-extrato {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #2a1845;
+  }
+  
+  .item-extrato:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  
+  .valor-saida {
+    color: #ff7b9c;
+    font-weight: 700;
+  }
+  
+  .valor-entrada {
+    color: #2ecc8f;
+    font-weight: 700;
+  }
+  
+  /* ---------- RESPONSIVO ---------- */
+  @media (max-width: 900px) {
+    .app {
+      flex-direction: column;
+    }
+  
+    .menu {
+      width: 100%;
+    }
+  
+    .menu nav {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  
+    #sair {
+      margin-top: 0;
+    }
+  
+    .resumo-carteira {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .conteudo {
+      padding: 20px;
+    }
+  
+    .saldo-valor {
+      font-size: 32px;
+    }
+  }

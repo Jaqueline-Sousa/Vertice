@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprender · Invest V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="aprender.css">
+  <script src="aprender.js" defer></script>
+</head>
+<body>
+  <div class="app">
+
+    <aside class="menu">
+      <div class="marca">
+        <img src="img/mascote.png" alt="Logo V">
+        <h2>Invest V</h2>
+      </div>
+
+      <nav>
+        <a href="principal.html"><i class="fa-solid fa-house"></i> Início</a>
+        <a href="aprender.html" class="ativo"><i class="fa-solid fa-book-open"></i> Aprender</a>
+        <a href="#"><i class="fa-solid fa-chart-line"></i> Simulador</a>
+        <a href="#"><i class="fa-solid fa-wallet"></i> Carteira</a>
+        <a href="#"><i class="fa-solid fa-trophy"></i> Desafios</a>
+      </nav>
+
+      <button type="button" id="sair"><i class="fa-solid fa-right-from-bracket"></i> Sair</button>
+    </aside>
+
+    <main class="conteudo">
+
+      <header class="topo">
+        <div>
+          <p id="ola">Olá, iago!</p>
+          <h1>Aprender a investir</h1>
+        </div>
+
+        <div class="saldo">
+          <span>Saldo virtual (dinheiro de treino)</span>
+          <strong id="saldo">R$ 10.000,00</strong>
+          <small id="nivel">Nível 2 · 100 XP</small>
+        </div>
+      </header>
+
+      <section class="dica">
+        <img src="img/mascote.png" alt="">
+        <p id="dica">Clique em uma aula para abrir o conteúdo e concluir o módulo.</p>
+      </section>
+
+      <section class="area-aprender" id="aprender">
+        <div class="progresso-aprender">
+          <div class="progresso-topo">
+            <span class="etiqueta">Progresso das aulas</span>
+            <small id="barraTexto">0 de 5 aulas concluídas (0%)</small>
+          </div>
+          <div class="barra"><i id="barra" style="width: 0%"></i></div>
+        </div>
+
+        <div class="barra-pesquisa-box">
+          <div class="campo-pesquisa">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="search"
+              id="pesquisaAula"
+              placeholder="Pesquisar aula por nome ou assunto..."
+              aria-label="Pesquisar aula"
+            >
+            <button type="button" id="limparPesquisa" class="btn-limpar" aria-label="Limpar pesquisa">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <div class="filtros-aula" role="group" aria-label="Filtrar aulas">
+            <button type="button" class="filtro-btn ativo" data-filtro="todas">Todas</button>
+            <button type="button" class="filtro-btn" data-filtro="pendentes">Pendentes</button>
+            <button type="button" class="filtro-btn" data-filtro="concluidas">Concluídas</button>
+          </div>
+        </div>
+
+        <p id="semResultados" class="sem-resultados" hidden>Nenhuma aula encontrada para esse filtro.</p>
+
+        <div class="trilha" id="trilha">
+
+          <div class="card card-aula" data-custo="500">
+            <span class="etiqueta">Aula 01</span>
+            <h3>Primeiros passos</h3>
+            <p>O que é investir e por que o dinheiro parado perde valor. · R$ 500,00</p>
+          </div>
+
+          <div class="card card-aula" data-custo="800">
+            <span class="etiqueta">Aula 02</span>
+            <h3>Juros compostos</h3>
+            <p>Como os juros sobre juros aceleram o crescimento do seu dinheiro. · R$ 800,00</p>
+          </div>
+
+          <div class="card card-aula" data-custo="1000">
+            <span class="etiqueta">Aula 03</span>
+            <h3>Renda fixa e Tesouro</h3>
+            <p>Entenda títulos públicos, CDBs e previsibilidade de retorno. · R$ 1.000,00</p>
+          </div>
+
+         
+
+        </div>
+      </section>
+
+      <button type="button" class="reiniciar" id="reiniciar">Reiniciar saldo e progresso</button>
+
+    </main>
+
+  </div>
+
+  <div class="modal-backdrop" id="modalAula" aria-hidden="true">
+    <div class="modal-painel" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+      <button type="button" class="modal-fechar" id="fecharModal" aria-label="Fechar modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="etiqueta" id="modalEtiqueta">Aula</span>
+      <h2 id="modalTitulo">Título da aula</h2>
+      <p id="modalDescricao">Descrição da aula.</p>
+      <div class="modal-conteudo" id="modalConteudo"></div>
+      <button type="button" class="modal-concluir" id="concluirAulaBtn">Concluir aula</button>
+    </div>
+  </div>
+</body>
+</html>

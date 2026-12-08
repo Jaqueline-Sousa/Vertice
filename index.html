@@ -16,13 +16,13 @@
 
     <aside class="menu">
       <div class="marca">
-        <img src="/img/mascote.png" alt="Logo V">
+        <img src="img/mascote.png" alt="Logo V">
         <h2>Invest V</h2>
       </div>
 
       <nav>
         <a href="principal.html" class="ativo"><i class="fa-solid fa-house"></i> Início</a>
-        <a href="#"><i class="fa-solid fa-book-open"></i> Aprender</a>
+        <a href="#aprender"><i class="fa-solid fa-book-open"></i> Aprender</a>
         <a href="#"><i class="fa-solid fa-chart-line"></i> Simulador</a>
         <a href="#"><i class="fa-solid fa-wallet"></i> Carteira</a>
         <a href="#"><i class="fa-solid fa-trophy"></i> Desafios</a>
@@ -35,34 +35,86 @@
 
       <header class="topo">
         <div>
-          <p id="ola">Olá!</p>
+          <p id="ola">Olá, iago!</p>
           <h1>Sua trilha de investimentos</h1>
         </div>
 
         <div class="saldo">
           <span>Saldo virtual (dinheiro de treino)</span>
-          <strong id="saldo">R$ 0,00</strong>
-          <small id="nivel">Nível 1 · 0 XP</small>
+          <strong id="saldo">R$ 10.000,00</strong>
+          <small id="nivel">Nível 2 · 100 XP</small>
         </div>
       </header>
 
       <section class="continuar">
         <div>
           <span class="etiqueta">Continue de onde parou</span>
-          <h2 id="proximoTitulo"></h2>
-          <p id="proximoTexto"></p>
-          <div class="barra"><i id="barra"></i></div>
-          <small id="barraTexto"></small>
+          <h2 id="proximoTitulo">Poupança vs. renda fixa</h2>
+          <p id="proximoTexto">Compare onde o seu dinheiro rende mais.</p>
         </div>
         <button type="button" id="continuarBtn">Continuar</button>
       </section>
 
       <section class="dica">
-        <img src="/img/mascote.png" alt="">
-        <p id="dica"></p>
+        <img src="img/mascote.png" alt="">
+        <p id="dica">Aqui você treina com dinheiro de mentira. Errar não custa nada!</p>
       </section>
 
-      <section class="trilha" id="trilha"></section>
+      <section class="area-aprender" id="aprender">
+        <div class="progresso-aprender">
+          <div class="progresso-topo">
+            <span class="etiqueta">Progresso em Aprender</span>
+            <small id="barraTexto">2 de 7 módulos concluídos (29%)</small>
+          </div>
+          <div class="barra"><i id="barra" style="width: 29%"></i></div>
+        </div>
+
+        <div class="trilha" id="trilha">
+
+          <div class="card card-aula concluido" data-custo="500">
+            <span class="etiqueta">Aula</span>
+            <h3>Primeiros passos</h3>
+            <p>O que é investir e por que o dinheiro parado perde valor.</p>
+          </div>
+
+          <div class="card concluido" data-custo="1000">
+            <span class="etiqueta">Simulação</span>
+            <h3>Juros compostos</h3>
+            <p>Veja o dinheiro crescendo mês a mês num gráfico.</p>
+          </div>
+
+          <div class="card" data-custo="1500">
+            <span class="etiqueta">Simulação</span>
+            <h3>Poupança vs. renda fixa</h3>
+            <p>Compare onde o seu dinheiro rende mais.</p>
+          </div>
+
+          <div class="card bloqueado" data-custo="2000">
+            <span class="etiqueta">Simulação</span>
+            <h3>Ações na bolsa</h3>
+            <p>Compre e venda ações de empresas fictícias.</p>
+          </div>
+
+          <div class="card bloqueado" data-custo="2000">
+            <span class="etiqueta">Simulação</span>
+            <h3>Diversificação</h3>
+            <p>Monte uma carteira e entenda por que não pôr tudo num só lugar.</p>
+          </div>
+
+          <div class="card bloqueado" data-custo="1500">
+            <span class="etiqueta">Cenário</span>
+            <h3>Crises e inflação</h3>
+            <p>Reaja a uma crise e veja o resultado da sua decisão.</p>
+          </div>
+
+          <div class="card bloqueado" data-custo="1500">
+            <span class="etiqueta">Desafio</span>
+            <h3>Desafio final</h3>
+            <p>Dobre o saldo sem perder mais de 10%.</p>
+          </div>
+
+        </div>
+      </section>
 
       <button type="button" class="reiniciar" id="reiniciar">Reiniciar saldo e progresso</button>
     </main>
